@@ -82,6 +82,7 @@ Go through every group and note each sign you find with where it lives. Each lin
 - Stock robots, glowing brains, circuit lines or holograms for anything AI → remove, or show what the AI actually produces
 - Text, fake buttons or a fake logo baked into an image → real text in the page, a clean image without text
 - An image that does not blend into the page, with a hard edge and a different black → background matched to the page and a soft mask at the edges
+- Dark or pale thumbnails losing their edges in a borderless grid → keep the item borderless and add a subtle `inset 0 0 0 1px` inner hairline ring on the media frame itself
 - A visual on every section → one visual where it helps, usually only the hero
 
 ## Motion
@@ -117,6 +118,10 @@ The fixes are explained in [rtl.md](rtl.md).
 These are not slop, but they are what a cleaned up screen falls back to when nobody made a decision. Watch for them after the passes.
 
 - Pure grey #161616 page, Inter, white text and the old brand color on one button, on a product whose world is warm or bright → a ramp tinted toward the world and an accent from it
+- Second-generation AI slop: warm paper beige (`#f6f4ef`) + ink black + terracotta/vermilion accent applied by habit to products outside paper/craft → derive the ramp from the actual product world (e.g. cool studio grey for hardware, pure white + monochrome for developer tools)
+- Uniform `01 / 02 / 03 / 04` numbered feature lists where every title and two-line description has identical length → natural prose, asymmetric photo/spec pairs, or varied visual rhythm
+- Small colored English kicker with a middle dot above every headline, like `Agent Skill · Borderless-first` → drop it and let the headline stand on its own
+- Poetic two-line slogans ("Reduce X, Y becomes quiet") paired with a stock left-copy / right-dark-mockup split → plain statement of what the product is, backed by a real scene or concrete product view
 - A headline that would fit another product if you swapped the name → say what this product does, with its own nouns
 - A hero visual that is an empty box or a generic picture → a product preview in code or an image from the world
 - Every product getting the same layout, type and palette → let the direction choose

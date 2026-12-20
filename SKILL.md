@@ -168,6 +168,7 @@ If the product already has a real brand, like a logo file, a color or a typeface
 - Under the scene, or as the visual when there is no tool, show the product. Build a preview in code of what the page already promises, with the project's components or careful HTML and plausible data, like the main screen, one key card or the result the product produces. Showing what the copy already claims is not inventing a feature. In a scene hero it rises from the bottom edge and runs past it.
 - The product view carries a moment, not just a plain card. A rendered object inside it, like a payment card on a figure, a rich chart or a small object from the world. These are kinds of objects, so using one that fits is fine.
 - Before this pass, look at the references in [references/refs.md](references/refs.md). Take qualities from them, like composition, light, restraint and how the moment is placed, never their subject or layout.
+- In borderless galleries, video grids or cardless shelves, thumbnails whose background is close to the page tone can bleed into the surface. Keep them borderless outside and place a subtle inner edge ring (`inset 0 0 0 1px` at 6 to 8% ink/white) on the media frame itself—never wrap the whole item in a bordered card. For studio product shots on a uniform backdrop, match the section background to the photo's backdrop tone and use a soft edge mask so the object sits directly on the page.
 - Rendered objects and scenes come from an image generation tool when you have one. If you do not, build what you can in code, write the prompts for the rest and leave empty slots of the right size.
 - How to pick the subject, the prompt recipe and how to place the image are in [references/visuals.md](references/visuals.md). Read it before this pass.
 
@@ -219,7 +220,7 @@ It adds a few minutes, so make it only when the user wants it.
 - Do not replace removed decoration with new decoration, and do not swap one trend for another like glass, grain, noise, neon or bento grids.
 - Do not invent features, claims or data.
 - Do not invent a fake before for the story video unless the user asks for one. Step 0 is the real original screen, not a caricature of it.
-- Do not fall back to the same look for every product. The direction decides the palette tint, type and visual, not habit.
+- Do not fall back to the same look for every product. The direction decides the palette tint, type and visual, not habit. Watch especially for **second-generation AI slop**—the "anti-slop" template models default to once neon is banned: warm paper beige (`#f6f4ef`) + ink + terracotta/vermilion accent on unrelated products, uniform `01 / 02 / 03 / 04` numbered feature lists with equal-length copy, small colored English kickers with middle dots above every headline (`Category · Tagline`), and poetic two-line slogans paired with a stock left-copy / right-dark-mockup split.
 
 ## Checklist
 
@@ -243,4 +244,5 @@ It adds a few minutes, so make it only when the user wants it.
 - [ ] The first screen is composed as a whole with no dead empty band
 - [ ] No looping or bouncy motion, one easing curve, no animated layout properties
 - [ ] Template check. If you swapped the product name for another product's, would the screen still fit? If yes, push the direction harder in the copy, the visual and the signature detail
+- [ ] Second-generation AI slop check: no default warm-beige + terracotta habit on unrelated products, no uniform `01–04` numbered lists, no colored middle-dot kickers above headlines, and no poetic filler slogans
 - [ ] The story video's step 0 matches the real original, unless the user asked for an exaggerated before
