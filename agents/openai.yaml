@@ -1,0 +1,4 @@
+interface:
+  display_name: "Noslop"
+  short_description: "Turn vibecoded, AI-looking UI into a quiet, borderless-first designed interface"
+  default_prompt: "Use $noslop on this screen so it stops looking AI-generated."
